@@ -1,7 +1,7 @@
 package com.fifa.fifaWorldCup_OrderService.service;
 
 import com.fifa.fifaWorldCup_OrderService.client.InventoryServiceClient;
-import com.fifa.fifaWorldCup_OrderService.customExceptions.OutOfStockException;
+import com.fifa.fifaWorldCup_OrderService.exceptionHandler.customExceptions.OutOfStockException;
 import com.fifa.fifaWorldCup_OrderService.dto.InventoryReservationResponse;
 import com.fifa.fifaWorldCup_OrderService.dto.OrderConfirmationResponse;
 import com.fifa.fifaWorldCup_OrderService.dto.OrderRequestDto;

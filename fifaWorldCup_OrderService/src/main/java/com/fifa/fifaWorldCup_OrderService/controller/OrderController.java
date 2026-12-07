@@ -23,4 +23,9 @@ public class OrderController {
         return confirmationResponse;
     }
 
+    @GetMapping
+    public String hello() {
+        return "Hello From Order Service";
+    }
+
 }

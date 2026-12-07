@@ -1,4 +1,4 @@
-package com.fifa.fifaWorldCup_OrderService.customExceptions;
+package com.fifa.fifaWorldCup_OrderService.exceptionHandler.customExceptions;
 
 public class OutOfStockException extends RuntimeException {
 
